@@ -66,4 +66,4 @@ Pushing to `main` deploys to **GitHub Pages** via `.github/workflows/deploy.yml`
 - Density: `density` in `src/App.jsx` (phones use 0.6 automatically)
 - Timing and camera: `src/animations/growthTimeline.js` · Mirror: `src/components/ReflectiveFloor.jsx`
 
-Made with Claude + code. If you make your own version, tag Arpita Tech AI.
+
