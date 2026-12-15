@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-single
+fontsrc
+*.tgz
+.DS_Store

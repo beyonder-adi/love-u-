@@ -1,0 +1,15 @@
+html, body, #root { margin: 0; height: 100%; background: #050205; overflow: hidden; }
+canvas { display: block; touch-action: none; }
+
+/* tiny music toggle (bottom-right). Press M as well. */
+.music-btn {
+  position: fixed; right: 16px; bottom: 16px; z-index: 10;
+  width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center; padding: 0; cursor: pointer;
+  color: #ffd1e1; background: rgba(20, 8, 14, 0.55);
+  border: 1px solid rgba(255, 150, 190, 0.35);
+  backdrop-filter: blur(6px);
+  opacity: 0.55; transition: opacity 0.25s, transform 0.25s, border-color 0.25s;
+}
+.music-btn:hover { opacity: 1; transform: scale(1.08); border-color: rgba(255, 150, 190, 0.8); }
+.music-btn svg { width: 20px; height: 20px; }
